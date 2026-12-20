@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey all, I'm PeterRJones321 🪐
 
-<!--
-**PeterRJones321/PeterRJones321** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer by day, tinkerer by night. CS student.
 
-Here are some ideas to get you started:
+> Good evening, I'm a data engineer. Writing more Swift. Mostly C++. Loves fermentation and drones. 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Java & Kotlin` · `C++ & Python` · `Kotlin` · `Bash` · `PHP` · `TypeScript & React`
+
+### A few things about me
+
+- 💬 Ask me about CSS
+- 🔭 Currently building a bot for personal use
+- 🌱 Learning Arabic and French
+
+### When I'm not coding
+
+- Into martial arts and comics
+- Always up for a good book recommendation
+
+_Happy coding!_
